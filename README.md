@@ -1,5 +1,5 @@
 # Oi!✌️ Me chamo Thiago! 
-#### Tenho 22 anos, universitário e tenho interesse na área de back-end em programação!
+#### Tenho 24 anos, universitário e tenho bastante interesse na área de back-end em programação!
 
 ## 💻Principais linguagens e ferramentas
 ![Python](https://img.shields.io/badge/python-3670A0?style=for-the-badge&logo=python&logoColor=ffdd54)
